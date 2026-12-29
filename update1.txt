@@ -1,0 +1,14 @@
+CivicFlow – Today's 4 Major Decisions
+1. Institutional & Member Verification
+•	Members register and log in using their institutional email and password, verified through email OTP.
+•	CivicFlow automatically attaches the institution's unique registration number to every complaint through the backend.
+2. Access & Dashboard Distribution
+•	Access will be controlled through a permission-based system rather than distributing complex dashboards initially.
+•	Users will only access the features and information permitted by their assigned roles.
+3. Institutional Login & Identification
+•	Login follows four steps: Institution Type → Institution → Role → Login.
+•	Each institution has separate ID formats for Hosts, Admins, Workers and Students/Members; the backend verifies the actual assigned role.
+4. Hierarchy, Complaint Management & Accountability
+•	Central Host oversees all institutions; Institution Host manages Admins and Workers; Admins manage services; Workers investigate and resolve complaints; Members submit complaints.
+•	Workers can submit evidence clips to flag potentially false complaints, but Admins decide after reviewing evidence; repeated verified misuse can lead to account suspension or revocation.
+
