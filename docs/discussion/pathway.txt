@@ -1,0 +1,35 @@
+CivicFlow – Phase-wise technical distribution
+Phase 1: Working MVP
+Must-have features
+Frontend (React)	Backend (Java + Spring Boot)	AI (Python + FastAPI)	Database (PostgreSQL)
+Registration and login pages	Registration and login APIs	—	Users table
+User dashboard	User authentication and role management	—	Roles and permissions
+Complaint submission form	Create complaint API	—	Complaints table
+Complaint tracking page	Complaint retrieval and status APIs	—	Complaint status data
+Image upload interface	Image upload and storage handling	—	Image metadata
+Admin dashboard	Admin management APIs	—	Institution table
+Staff dashboard	Staff management APIs	—	Staff table
+Department management UI	Department CRUD APIs	—	Departments table
+Manual staff assignment UI	Complaint assignment APIs	—	Assignment records
+Status update interface	Complaint status update APIs	—	Status history
+Phase 2: AI-powered intelligence
+Core innovation
+Frontend (React)	Backend (Java + Spring Boot)	AI (Python + FastAPI)	Database (PostgreSQL)
+Display predicted complaint category	Send complaint data to AI	AI complaint classification	Store predicted category
+Display priority level	Retrieve and store AI priority	Smart priority detection	Priority field
+Show similar complaints	Request similarity analysis	Duplicate complaint detection	Complaint embeddings or references
+Display recurring issue alerts	Retrieve AI clustering results	Recurring issue detection and clustering	Issue clusters and incident records
+SmartAssign recommendation panel	Fetch staff data and send assignment context to AI	Recommend suitable staff based on skills and workload	Staff skills, workload and assignments
+Resolution suggestions panel	Request and store AI suggestions	AI resolution suggestions	Resolution suggestions
+Institutional insights dashboard	Provide analytics APIs	Analyse complaint patterns	Aggregated complaint data
+Phase 3: Advanced intelligence
+Future development
+Frontend (React)	Backend (Java + Spring Boot)	AI (Python + FastAPI)	Database (PostgreSQL)
+Predictive insights dashboard	Retrieve predictions	Predictive issue detection	Historical complaint data and predictions
+Complaint heatmap	Provide location-based complaint data	Analyse complaint density and patterns	Location data
+AI chatbot interface	Chat API and access control	AI conversational assistant	Chat history, if retained
+Language selection and translation UI	Manage language preferences	Multilingual processing	Language preferences
+QR scanning interface	QR validation and location APIs	Optional image/text understanding	QR codes and location mappings
+Trend forecasting charts	Forecast retrieval APIs	Institutional trend forecasting	Historical trends and forecast results
+
+
