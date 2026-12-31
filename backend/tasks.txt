@@ -1,0 +1,75 @@
+Exact tasks our backend will perform
+1. User authentication
+- Register new users.
+- Verify institutional ID or institutional email.
+- Authenticate users during login.
+- Validate login credentials.
+- Manage sessions and logout.
+- Identify the user's institution after login.
+2. Institution management
+- Register institutions.
+- Generate and manage institution IDs.
+- Associate users with their institutions.
+- Enforce institution-level data isolation.
+- Validate whether an institution is active and authorised.
+3. Role and permission management
+- Assign user roles: User, Worker, Officer and Admin.
+- Check permissions before executing requests.
+- Restrict access to unauthorised features.
+- Prevent users from performing actions outside their roles.
+- Enforce institution-specific permissions.
+4. Category management
+- Retrieve available complaint categories.
+- Retrieve subcategories and individual issues.
+- Check which categories an institution has enabled.
+- Process institution-specific custom categories and issues.
+- Validate selected complaint options before submission.
+5. Complaint management
+- Receive complaint submissions from users.
+- Accept multiple selected issues in one submission.
+- Validate complaint information.
+- Generate unique complaint and submission IDs.
+- Associate complaints with the correct user and institution.
+- Process requests to view complaint status.
+- Provide complaint information to authorised users.
+- Prepare complaint data for future AI integration.
+6. Task management
+- Create and process task records.
+- Associate tasks with relevant complaints.
+- Receive or process initial assignments from the AI integration.
+- Validate proposed worker assignments.
+- Notify the assigned worker, responsible officer and admin.
+- Process manual reassignment by authorised officers/admins.
+- Maintain assignment history.
+- Check task status before allowing updates.
+7. Worker management
+- Validate worker identity and permissions.
+- Provide workers with their assigned tasks.
+- Process worker progress updates.
+- Process obstacle reports.
+- Process reassignment requests.
+- Notify officers and admins when intervention is required.
+- Prevent workers from modifying tasks assigned to someone else.
+8. Task verification
+- Receive completion reports from workers.
+- Receive completion evidence.
+- Forward completed tasks for officer verification.
+- Allow authorised officers to approve completion.
+- Allow officers to reopen incomplete tasks.
+- Process tasks placed on hold.
+- Maintain task status history.
+9. Notifications and escalation
+- Trigger notifications for new assignments.
+- Notify officers and admins about worker obstacles.
+- Notify officers and admins about reassignment requests.
+- Detect overdue responses based on configured deadlines.
+- Notify relevant people about delayed tasks.
+- Notify workers about reopened or updated tasks.
+10. Security and validation
+- Validate incoming API requests.
+- Enforce authentication and authorisation.
+- Validate submitted information.
+- Protect institution-specific data.
+- Handle errors and invalid requests.
+- Prevent unauthorised record modifications.
+- Maintain audit logs of important actions.

@@ -1,0 +1,177 @@
+Your development roadmap
+There are two major stages:
+1. Core Java — learn the language and build a working console prototype.
+2. Backend development — turn that prototype into a real backend using Spring Boot and a database.
+Stage 1 — Core Java
+Your current stage
+Goal: Build a functional console-based complaint management system.
+1. Loops
+Next topic
+
+Learn:
+- for loop
+- while loop
+- do-while loop
+- Nested loops
+- break and continue
+What you'll build: A program that lets users submit multiple complaints without restarting it.
+
+2. Methods
+
+Learn:
+- Method declaration and calling
+- Parameters and arguments
+- Return values
+- void methods
+- Method overloading
+What you'll build: Separate methods for login, category selection, complaint submission and displaying complaints.
+
+3. Arrays and Strings
+
+Learn:
+- One-dimensional arrays
+- Array traversal
+- String methods
+- String comparison
+- Two-dimensional arrays (basic understanding)
+What you'll build: Store and display predefined complaint categories and issues.
+
+4. Object-Oriented Programming (OOP)
+
+Learn:
+- Classes and objects
+- Constructors
+- this keyword
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Interfaces
+- Access modifiers
+What you'll build: Separate Java classes for:
+- User
+- Institution
+- Admin
+- Category
+- Subcategory
+- Complaint
+5. Collections Framework
+
+Learn:
+- ArrayList
+- HashSet
+- HashMap
+- Iterators
+- Generics
+- Basic collection operations
+What you'll build: A multi-select complaint system where users can select several issues using a checkbox-like console interface.
+
+6. Exception Handling and Enums
+
+Learn:
+- try, catch, finally
+- throw and throws
+- Custom exceptions
+- Enum types
+What you'll build: Input validation, complaint status management and error handling.
+
+7. File Handling and Basic Java Architecture
+
+Learn:
+- Reading and writing files
+- Packages
+- Imports
+- Basic debugging
+- Maven fundamentals
+- Git and GitHub workflow
+What you'll build: A working console prototype that can save and retrieve complaint information.
+
+Stage 2 — Real backend development
+After Core Java
+Goal: Convert your console prototype into a backend that a frontend application can communicate with.
+8. SQL and Database Management
+
+Learn:
+- Database fundamentals
+- Tables, rows and columns
+- Primary and foreign keys
+- SQL SELECT, INSERT, UPDATE, DELETE
+- Joins
+- Relationships
+- PostgreSQL
+Project milestone: Design the actual complaint database.
+
+9. Spring Boot
+
+Learn:
+- Spring Boot fundamentals
+- Dependency Injection
+- Controllers
+- Services
+- Repositories
+- Application configuration
+Project milestone: Create the backend application.
+
+10. REST APIs
+
+Learn:
+- HTTP methods: GET, POST, PUT, PATCH, DELETE
+- Request and response
+- JSON
+- DTOs
+- API validation
+- HTTP status codes
+Project milestone: Allow the frontend to submit complaints and retrieve available categories.
+
+11. JPA and Hibernate
+
+Learn:
+- Entity classes
+- Entity relationships
+- One-to-many
+- Many-to-one
+- Database CRUD operations
+- Repository queries
+Project milestone: Connect your Spring Boot application to PostgreSQL.
+
+12. Authentication and Authorisation
+
+Learn:
+- Spring Security
+- Password hashing
+- Authentication
+- Authorisation
+- JWT
+- Role-based access control
+Project milestone: Implement:
+- Institution login
+- User verification
+- Institution identification
+- Admin permissions
+- User and admin access restrictions
+13. Advanced Backend Features
+
+Learn:
+- File uploads
+- API documentation using Swagger
+- JUnit testing
+- Mockito
+- Integration testing
+- Logging
+- Basic deployment and Docker
+Project milestone: Prepare the backend for frontend integration and deployment.
+
+What the final system will contain
+babum.in
+
+
+Feature	Concepts required
+User login	Spring Security, JWT
+Automatic institution identification	Authentication, database
+Master complaint categories	Collections, SQL, JPA
+Institution-specific categories	Relationships, admin APIs
+Digital checkbox selection	Arrays, ArrayList, REST
+Complaint submission	DTOs, validation, database
+Admin permissions	Role-based security
+Complaint tracking	CRUD, database
+Analytics and reporting	SQL, queries
